@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Interaktivt Visitkort</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background-color: white;
+            width: 320px;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-color: #ddd;
+            margin: 0 auto 15px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 8px;
+            background-color: #3498db;
+            color: white;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
+          /* Färdiga CSS-klasser att aktivera med JavaScript */
+        .dark-mode {
+            background-color: #2c3e50;
+            color: white;
+        }
+
+        .party-mode {
+            background-color: #e84393;
+            color: #ffeaa7;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div id="visitkort" class="card">
+        <div id="avatar" class="profile-img">🤖</div>
+        <h2 id="namn">Förnamn Efternamn</h2>
+        <p id="titel">Webbutvecklare i träning</p>
+        <p id="status">Status: Offline</p>
+        
+
+        <div class="btn-group">
+            <!-- Fyll i onclick-attributen och lägg till fler knappar enligt instruktionerna längst ner -->
+            <button onclick='document.getElementById("status").textContent=" Status: Online🟢"'>1. Ändra Status</button>
+            
+            <button onclick='document.getElementById("namn").textContent="Olof Bergsten"';
+            this.textContent="Namn uppdaterat">2. Byt Namn</button>
+            
+            <button onclick='document.getElementById("visitkort").classList.toggle("dark-mode")'>3. Mörkt Tema</button>
+            
+            <button onclick='document.getElementById("avatar").textContent="😪"'>4. Byt Avatar</button>
+
+            <button onclick='document.getElementById("titel").innerHTML="<b><i>Kodexpert</i></b>"'>5. Styla Titel</button>
+
+            <button onclick='document.getElementById("visitkort").classList.toggle("party-mode")'>6. Festtema</button>
+
+        </div>
+    </div>
+
+</body>
+</html>
